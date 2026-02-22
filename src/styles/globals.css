@@ -1,0 +1,18 @@
+/* stylelint-disable-next-line at-rule-no-unknown */
+@import "tailwindcss";
+
+/* stylelint-disable-next-line css-unknownAtRules */
+@theme {
+  --font-sans:
+    "Manrope", var(--font-sans), ui-sans-serif, system-ui, sans-serif,
+    "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+  --color-primary: #19e65e;
+  --color-background-light: #f6f8f6;
+  --color-background-dark: #112116;
+}
+
+@layer utilities {
+  .soft-glow {
+    box-shadow: 0 0 20px rgba(25, 230, 94, 0.15);
+  }
+}
