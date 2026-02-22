@@ -26,7 +26,7 @@ export default function RootLayout({
 			<head>
 				<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet" />
 			</head>
-			<body className="font-sans antialiased bg-[#f6f8f6] dark:bg-[#112116] text-slate-900 dark:text-slate-100 transition-colors duration-300">
+			<body className="font-sans antialiased bg-[#f6f8f6] text-slate-900 transition-colors duration-300">
 				<TRPCReactProvider>{children}</TRPCReactProvider>
 			</body>
 		</html>

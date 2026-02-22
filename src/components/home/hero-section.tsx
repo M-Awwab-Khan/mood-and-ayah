@@ -14,10 +14,10 @@ export function HeroSection({ children }: { children?: React.ReactNode }) {
                     <div className="mb-6 inline-flex items-center rounded-full bg-primary/10 px-3 py-1 text-xs font-semibold uppercase tracking-wider text-primary">
                         A Spiritual Companion
                     </div>
-                    <h1 className="mb-6 text-4xl font-extrabold tracking-tight text-slate-900 dark:text-slate-100 md:text-6xl">
+                    <h1 className="mb-6 text-4xl font-extrabold tracking-tight text-slate-900 md:text-6xl">
                         Every state of the heart has a home here.
                     </h1>
-                    <p className="mx-auto mb-10 max-w-xl text-lg text-slate-600 dark:text-slate-400">
+                    <p className="mx-auto mb-10 max-w-xl text-lg text-slate-600">
                         How does your heart feel today? Express your heart and find divine guidance tailored to your soul's current state.
                     </p>
                 </motion.div>

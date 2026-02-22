@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Mood and Ayah | Emotional Check-in</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@200;300;400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#19e65e",
+                        "background-light": "#f6f8f6",
+                        "background-dark": "#112116",
+                    },
+                    fontFamily: {
+                        "display": ["Manrope", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+<style>
+        body {
+            font-family: 'Manrope', sans-serif;
+        }
+        .soft-glow:hover {
+            box-shadow: 0 0 20px rgba(25, 230, 94, 0.15);
+        }
+    </style>
+</head>
+<body class="dark:bg-background-dark text-slate-900 dark:text-slate-100 min-h-screen flex flex-col font-display bg-gradient-to-b from-white to-[#f0f9f1]">
+<!-- Header -->
+<header class="w-full max-w-7xl mx-auto px-6 py-8 flex justify-between items-center">
+<div class="flex items-center gap-2 group cursor-pointer">
+<div class="bg-primary/20 p-2 rounded-lg text-primary">
+<span class="material-symbols-outlined text-2xl">eco</span>
+</div>
+<h1 class="text-xl font-bold tracking-tight text-slate-800 dark:text-slate-100">Mood and Ayah</h1>
+</div>
+<button class="flex items-center gap-2 px-4 py-2 rounded-full border border-primary/20 hover:bg-primary/5 transition-colors text-sm font-medium">
+<span class="material-symbols-outlined text-lg">account_circle</span>
+<span>My Journey</span>
+</button>
+</header>
+<!-- Main Content -->
+<main class="flex-grow flex flex-col items-center justify-center px-6 py-12 max-w-5xl mx-auto w-full">
+<!-- Hero Section -->
+<section class="text-center space-y-4 mb-28">
+<h2 class="text-4xl md:text-5xl font-semibold text-slate-900 dark:text-slate-50 tracking-tight leading-tight">
+                How is your heart feeling today?
+            </h2>
+<p class="text-lg text-slate-500 dark:text-slate-400 max-w-2xl mx-auto font-light leading-relaxed">
+                Every feeling has guidance. Take a moment to check in with yourself.
+            </p>
+</section>
+<!-- Emotion Grid -->
+<section class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 w-full">
+<!-- Overwhelmed -->
+<button class="flex flex-col text-left p-8 bg-white dark:bg-slate-900/40 border border-slate-100 dark:border-slate-800 rounded-xl transition-all duration-300 hover:border-primary/50 soft-glow group border-slate-50/50 shadow-none hover:shadow-lg hover:shadow-primary/5">
+<div class="w-12 h-12 rounded-lg bg-primary/10 flex items-center justify-center mb-6 text-primary group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined text-3xl text-primary">waves</span>
+</div>
+<h3 class="text-xl font-semibold mb-2">I feel overwhelmed</h3>
+<p class="text-slate-500 dark:text-slate-400 italic text-[13px] text-slate-400">There's too much on my plate.</p>
+</button>
+<!-- Anxious -->
+<button class="flex flex-col text-left p-8 bg-white dark:bg-slate-900/40 border border-slate-100 dark:border-slate-800 rounded-xl transition-all duration-300 hover:border-primary/50 soft-glow group border-slate-50/50 shadow-none hover:shadow-lg hover:shadow-primary/5">
+<div class="w-12 h-12 rounded-lg bg-primary/10 flex items-center justify-center mb-6 text-primary group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined text-3xl text-primary">air</span>
+</div>
+<h3 class="text-xl font-semibold mb-2">I'm anxious</h3>
+<p class="text-slate-500 dark:text-slate-400 italic text-[13px] text-slate-400">I'm worried about what's next.</p>
+</button>
+<!-- Heavy Heart -->
+<button class="flex flex-col text-left p-8 bg-white dark:bg-slate-900/40 border border-slate-100 dark:border-slate-800 rounded-xl transition-all duration-300 hover:border-primary/50 soft-glow group border-slate-50/50 shadow-none hover:shadow-lg hover:shadow-primary/5">
+<div class="w-12 h-12 rounded-lg bg-primary/10 flex items-center justify-center mb-6 text-primary group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined text-3xl text-primary">heart_broken</span>
+</div>
+<h3 class="text-xl font-semibold mb-2">My heart feels heavy</h3>
+<p class="text-slate-500 dark:text-slate-400 italic text-[13px] text-slate-400">I'm carrying a weight I can't name.</p>
+</button>
+<!-- Grateful -->
+<button class="flex flex-col text-left p-8 bg-white dark:bg-slate-900/40 border border-slate-100 dark:border-slate-800 rounded-xl transition-all duration-300 hover:border-primary/50 soft-glow group border-slate-50/50 shadow-none hover:shadow-lg hover:shadow-primary/5">
+<div class="w-12 h-12 rounded-lg bg-primary/10 flex items-center justify-center mb-6 text-primary group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined text-3xl text-primary">favorite</span>
+</div>
+<h3 class="text-xl font-semibold mb-2">I feel grateful</h3>
+<p class="text-slate-500 dark:text-slate-400 italic text-[13px] text-slate-400">My heart is full and I want to say Alhumdulillah.</p>
+</button>
+<!-- Lost -->
+<button class="flex flex-col text-left p-8 bg-white dark:bg-slate-900/40 border border-slate-100 dark:border-slate-800 rounded-xl transition-all duration-300 hover:border-primary/50 soft-glow group border-slate-50/50 shadow-none hover:shadow-lg hover:shadow-primary/5">
+<div class="w-12 h-12 rounded-lg bg-primary/10 flex items-center justify-center mb-6 text-primary group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined text-3xl text-primary">explore</span>
+</div>
+<h3 class="text-xl font-semibold mb-2">I feel lost</h3>
+<p class="text-slate-500 dark:text-slate-400 italic text-[13px] text-slate-400">I'm looking for a path forward.</p>
+</button>
+<!-- Motivation -->
+<button class="flex flex-col text-left p-8 bg-white dark:bg-slate-900/40 border border-slate-100 dark:border-slate-800 rounded-xl transition-all duration-300 hover:border-primary/50 soft-glow group border-slate-50/50 shadow-none hover:shadow-lg hover:shadow-primary/5">
+<div class="w-12 h-12 rounded-lg bg-primary/10 flex items-center justify-center mb-6 text-primary group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined text-3xl text-primary">bolt</span>
+</div>
+<h3 class="text-xl font-semibold mb-2">I need motivation</h3>
+<p class="text-slate-500 dark:text-slate-400 italic text-[13px] text-slate-400">I need a spark to keep going.</p>
+</button>
+</section>
+<!-- Decorative Pattern -->
+<div class="mt-20 opacity-30">
+<div class="flex gap-4">
+<span class="material-symbols-outlined text-primary">spa</span>
+<span class="material-symbols-outlined text-primary">spa</span>
+<span class="material-symbols-outlined text-primary">spa</span>
+</div>
+</div>
+</main>
+<!-- Footer -->
+<footer class="w-full py-12 px-6 border-t border-slate-100 dark:border-slate-800/50">
+<div class="max-w-7xl mx-auto flex flex-col items-center gap-8">
+<p class="bg-primary/5 border border-primary/10 px-8 py-3 rounded-full text-slate-500 dark:text-slate-400 font-light text-center tracking-wide italic">
+                Allah understands every state of the heart.
+            </p>
+<div class="flex gap-12 text-sm font-medium text-slate-400 dark:text-slate-600">
+<a class="hover:text-primary transition-colors" href="#">Spiritual Resources</a>
+<a class="hover:text-primary transition-colors" href="#">Privacy</a>
+<a class="hover:text-primary transition-colors" href="#">Terms of Peace</a>
+</div>
+<div class="mt-4 text-xs text-slate-300 dark:text-slate-700">
+                © 2024 Mood and Ayah. Crafted for your soul.
+            </div>
+</div>
+</footer>
+</body></html>

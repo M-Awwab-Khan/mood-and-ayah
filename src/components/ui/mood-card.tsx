@@ -26,7 +26,7 @@ export function MoodCard({ mood, iconName, delay = 0, className, ...props }: Moo
             }}
             whileTap={{ scale: 0.98 }}
             className={cn(
-                "flex items-center gap-2 rounded-xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 px-5 py-3 text-sm font-medium hover:border-primary hover:text-primary transition-all soft-glow",
+                "flex items-center gap-2 rounded-xl border border-slate-200 bg-white px-5 py-3 text-sm font-medium hover:border-primary hover:text-primary transition-all soft-glow",
                 className
             )}
             {...props}

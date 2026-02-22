@@ -1,7 +1,7 @@
 export function CTASection() {
     return (
         <section className="px-6 py-24 w-full">
-            <div className="mx-auto max-w-5xl overflow-hidden rounded-[2rem] bg-background-dark dark:bg-slate-900 p-12 text-center text-white lg:p-20 relative">
+            <div className="mx-auto max-w-5xl overflow-hidden rounded-[2rem] bg-background-dark p-12 text-center text-white lg:p-20 relative">
                 {/* Abstract Pattern Background */}
                 <div className="absolute inset-0 opacity-10" style={{ backgroundImage: "radial-gradient(circle at 2px 2px, #19e65e 1px, transparent 0)", backgroundSize: "40px 40px" }}></div>
                 <div className="relative z-10">
