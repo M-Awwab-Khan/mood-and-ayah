@@ -30,7 +30,7 @@ export default function MoodsPage() {
 
                     {/* Minimal aesthetic rounded search bar */}
                     <div className="mx-auto mt-10 max-w-md w-full relative flex items-center">
-                        <span className="material-symbols-outlined absolute left-4 pointer-events-none">search</span>
+                        <span className="material-symbols-outlined absolute text-primary left-4 pointer-events-none z-10">search</span>
                         <input
                             type="text"
                             placeholder="Find a mood (e.g., patience, joy)..."
