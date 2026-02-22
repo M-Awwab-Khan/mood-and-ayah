@@ -17,10 +17,10 @@ export default function MoodsPage() {
         <div className="min-h-screen flex flex-col bg-gradient-to-b from-white to-[#f0f9f1]">
             <Header />
 
-            <main className="flex-grow flex flex-col items-center justify-center px-6 py-12 max-w-5xl mx-auto w-full">
+            <main className="flex-grow flex flex-col items-center justify-center px-6 py-32 max-w-5xl mx-auto w-full">
 
                 {/* Hero Section */}
-                <section className="text-center space-y-4 mb-16 w-full">
+                <section className="text-center space-y-4 mb-24 w-full">
                     <h2 className="text-4xl md:text-5xl font-semibold text-slate-900 tracking-tight leading-tight">
                         How is your heart feeling today?
                     </h2>
@@ -30,7 +30,7 @@ export default function MoodsPage() {
 
                     {/* Minimal aesthetic rounded search bar */}
                     <div className="mx-auto mt-10 max-w-md w-full relative flex items-center">
-                        <span className="material-symbols-outlined absolute left-4 text-slate-400 pointer-events-none">search</span>
+                        <span className="material-symbols-outlined absolute left-4 pointer-events-none">search</span>
                         <input
                             type="text"
                             placeholder="Find a mood (e.g., patience, joy)..."
@@ -40,7 +40,7 @@ export default function MoodsPage() {
                 </section>
 
                 {/* Emotion Grid */}
-                <section className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 w-full mb-12">
+                <section className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 w-full mb-24">
                     {moods.map((m, idx) => (
                         <button key={idx} className="flex flex-col text-left p-8 bg-white border border-slate-100 rounded-xl transition-all duration-300 hover:border-primary/50 soft-glow group border-slate-50/50 shadow-none hover:shadow-lg hover:shadow-primary/5">
                             <div className="w-12 h-12 rounded-lg bg-primary/10 flex items-center justify-center mb-6 text-primary group-hover:scale-110 transition-transform">
