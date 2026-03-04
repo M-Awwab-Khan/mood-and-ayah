@@ -1,0 +1,414 @@
+{
+  "moods": [
+    {
+      "slug": "overwhelmed",
+      "label": "Overwhelmed",
+      "description": "There's too much on my plate.",
+      "contextLine": "When everything presses in at once",
+      "iconName": "waves",
+      "displayOrder": 1
+    },
+    {
+      "slug": "anxious",
+      "label": "Anxious",
+      "description": "I'm worried about what's next.",
+      "contextLine": "When the mind races ahead of the moment",
+      "iconName": "air",
+      "displayOrder": 2
+    },
+    {
+      "slug": "heavy-heart",
+      "label": "Heavy Heart",
+      "description": "I'm carrying a weight I can't name.",
+      "contextLine": "When grief sits quietly inside",
+      "iconName": "heart_broken",
+      "displayOrder": 3
+    },
+    {
+      "slug": "grateful",
+      "label": "Grateful",
+      "description": "My heart is full and I want to say Alhamdulillah.",
+      "contextLine": "When the heart wants to overflow in thanks",
+      "iconName": "favorite",
+      "displayOrder": 4
+    },
+    {
+      "slug": "lost",
+      "label": "Lost",
+      "description": "I'm looking for a path forward.",
+      "contextLine": "When the path ahead is unclear",
+      "iconName": "explore",
+      "displayOrder": 5
+    },
+    {
+      "slug": "motivated",
+      "label": "Motivated",
+      "description": "I need a spark to keep going.",
+      "contextLine": "When you need to begin again",
+      "iconName": "bolt",
+      "displayOrder": 6
+    }
+  ],
+  "content": [
+    {
+      "type": "ayah",
+      "arabicText": "فَإِنَّ مَعَ الْعُسْرِ يُسْرًا ۝ إِنَّ مَعَ الْعُسْرِ يُسْرًا",
+      "surahName": "Surah Ash-Sharh",
+      "verseReference": "94:5-6",
+      "translationText": "For indeed, with hardship will be ease. Indeed, with hardship will be ease.",
+      "reflection": "This verse was revealed as a direct divine reassurance — and notice: Allah says it twice. The repetition is not coincidence. It is emphasis, tenderness, a hand on your shoulder. In Arabic grammar, the word for hardship (al-'usr) is definite — the same hardship — while ease (yusran) is indefinite, meaning it multiplies. One hardship, two eases. You are not being crushed; you are being shaped.",
+      "gentleAction": "Set down one task you have been carrying. Just one. The rest can wait.",
+      "actionIcon": "layers_clear",
+      "moods": ["overwhelmed"]
+    },
+    {
+      "type": "ayah",
+      "arabicText": "وَلَا تَهِنُوا وَلَا تَحْزَنُوا وَأَنتُمُ الْأَعْلَوْنَ إِن كُنتُم مُّؤْمِنِينَ",
+      "surahName": "Surah Ali 'Imran",
+      "verseReference": "3:139",
+      "translationText": "Do not weaken and do not grieve, and you will be superior if you are believers.",
+      "reflection": "These words descended after the Battle of Uhud — a moment of real defeat, real pain, real loss for the early Muslims. Allah did not minimize their struggle. He named it and then offered something greater: a reminder of who they truly were. Weakness is a feeling, not a fact. Grief is a visitor, not a permanent resident. Your worth was established long before this burden arrived.",
+      "gentleAction": "Write three things, however small, that you managed today.",
+      "actionIcon": "edit_note",
+      "moods": ["overwhelmed"]
+    },
+    {
+      "type": "hadith",
+      "arabicTextHadith": "عَجَبًا لِأَمْرِ الْمُؤْمِنِ إِنَّ أَمْرَهُ كُلَّهُ خَيْرٌ وَلَيْسَ ذَاكَ لِأَحَدٍ إِلَّا لِلْمُؤْمِنِ إِنْ أَصَابَتْهُ سَرَّاءُ شَكَرَ فَكَانَ خَيْرًا لَهُ وَإِنْ أَصَابَتْهُ ضَرَّاءُ صَبَرَ فَكَانَ خَيْرًا لَهُ",
+      "collection": "Sahih Muslim",
+      "hadithReference": "Book 55, Hadith 2999",
+      "narrator": "Suhayb ibn Sinan (رضي الله عنه)",
+      "grade": "Sahih",
+      "translationText": "Wondrous is the affair of the believer, for all of his affairs are good. If something good happens to him he is grateful, and that is good for him. If something bad happens to him he is patient, and that is good for him.",
+      "reflection": "The Prophet ﷺ opens with wonder — 'ajaban — as if marveling at the believer's position. This is not false optimism. It is a description of a spiritual architecture where both ease and difficulty become sources of good, depending on how you receive them. You cannot lose when you hold this frame. The overwhelm you feel right now is not excluded from this promise.",
+      "gentleAction": "Say 'Alhamdulillah 'ala kulli hal' — praise to Allah in every condition — and mean it for this moment.",
+      "actionIcon": "self_improvement",
+      "moods": ["overwhelmed", "grateful"]
+    },
+    {
+      "type": "ayah",
+      "arabicText": "وَمَن يَتَّقِ اللَّهَ يَجْعَل لَّهُ مَخْرَجًا ۝ وَيَرْزُقْهُ مِنْ حَيْثُ لَا يَحْتَسِبُ",
+      "surahName": "Surah At-Talaq",
+      "verseReference": "65:2-3",
+      "translationText": "And whoever fears Allah — He will make for him a way out, and will provide for him from where he does not expect.",
+      "reflection": "The Arabic word makhraj means an exit that you could not see — a door that wasn't on the map. When everything feels like a dead end, this verse is the reminder that Allah is not limited by what you can imagine. The provision coming for you will arrive from a direction you haven't even looked. Your job right now is not to find the exit yourself. Your job is to stay close to the One who already knows where it is.",
+      "gentleAction": "Identify one thing you are still assuming you must solve alone. Hand it over.",
+      "actionIcon": "key",
+      "moods": ["overwhelmed", "anxious", "lost"]
+    },
+    {
+      "type": "scholar_quote",
+      "scholarName": "Ibn al-Qayyim al-Jawziyyah",
+      "scholarSource": "Madarij al-Salikin",
+      "translationText": "Let your soul be patient with the decree of Allah, for what passed you by was never meant to befall you, and what befell you was never meant to pass you by.",
+      "reflection": "Ibn al-Qayyim wrote this at the intersection of theology and psychology — centuries before the terms existed. He understood that much of human suffering comes not from events themselves but from the belief that things should have been different. When you accept the decree, you are not surrendering your dignity. You are releasing a burden you were never supposed to carry.",
+      "gentleAction": "Sit for two minutes and consciously release one outcome you have been trying to control.",
+      "actionIcon": "open_hands",
+      "moods": ["overwhelmed", "anxious"]
+    },
+    {
+      "type": "ayah",
+      "arabicText": "أَلَا بِذِكْرِ اللَّهِ تَطْمَئِنُّ الْقُلُوبُ",
+      "surahName": "Surah Ar-Ra'd",
+      "verseReference": "13:28",
+      "translationText": "Verily, in the remembrance of Allah do hearts find rest.",
+      "reflection": "This is not a suggestion — it is a law of the soul, stated in the Quran with the certainty of a divine decree. The Arabic root 'tatma'inn' means a profound, settled stillness — like water that has stopped rippling. Anxiety is the heart searching for something solid in shifting ground. This verse is the reminder that the ground you are looking for already exists, and it was never made of circumstances.",
+      "gentleAction": "Sit still for two minutes. With each exhale, say 'Allah' once, quietly.",
+      "actionIcon": "self_improvement",
+      "moods": ["anxious"]
+    },
+    {
+      "type": "ayah",
+      "arabicText": "وَتَوَكَّلْ عَلَى اللَّهِ ۚ وَكَفَىٰ بِاللَّهِ وَكِيلًا",
+      "surahName": "Surah Al-Ahzab",
+      "verseReference": "33:3",
+      "translationText": "And put your trust in Allah — and sufficient is Allah as a Disposer of affairs.",
+      "reflection": "Tawakkul is not passivity — it is the radical act of doing your part and then releasing the outcome into hands infinitely more capable than yours. Anxiety lives in the gap between what you can do and what you cannot control. This verse is permission to close that gap — not by doing more, but by trusting more deeply. The word wakeel means a guardian who handles your affairs with full authority. You have the best possible representative.",
+      "gentleAction": "Name the one worry you cannot solve today and consciously hand it over before sleeping.",
+      "actionIcon": "handshake",
+      "moods": ["anxious", "overwhelmed"]
+    },
+    {
+      "type": "hadith",
+      "arabicTextHadith": "مَا يُصِيبُ الْمُسْلِمَ مِنْ نَصَبٍ وَلَا وَصَبٍ وَلَا هَمٍّ وَلَا حُزْنٍ وَلَا أَذًى وَلَا غَمٍّ حَتَّى الشَّوْكَةِ يُشَاكُهَا إِلَّا كَفَّرَ اللَّهُ بِهَا مِنْ خَطَايَاهُ",
+      "collection": "Sahih al-Bukhari",
+      "hadithReference": "Book 75, Hadith 5641",
+      "narrator": "Abu Sa'id al-Khudri and Abu Hurairah (رضي الله عنهما)",
+      "grade": "Sahih",
+      "translationText": "No fatigue, nor disease, nor sorrow, nor sadness, nor hurt, nor distress befalls a Muslim, even if it were the prick of a thorn, except that Allah expiates some of his sins for that.",
+      "reflection": "The Prophet ﷺ descends all the way down to a thorn prick — the smallest, most ordinary irritation — and says even that is not wasted. In the divine accounting, no discomfort is without purpose. What you are feeling now, whether named or nameless, is being received. It is being counted. It is not falling into nothing.",
+      "gentleAction": "Place your hand on your chest and acknowledge: this feeling is real, and it is seen.",
+      "actionIcon": "favorite_border",
+      "moods": ["anxious", "heavy-heart", "overwhelmed"]
+    },
+    {
+      "type": "scholar_quote",
+      "scholarName": "Ibn Ata'illah al-Iskandari",
+      "scholarSource": "Al-Hikam (The Book of Wisdoms), Aphorism 1",
+      "translationText": "One of the signs that you are relying on your own efforts is the anxiety you feel when a tribulation descends.",
+      "reflection": "Ibn Ata'illah wrote this as a mirror, not a rebuke. When anxiety spikes in difficulty, it is often because somewhere beneath the surface, we believed we were in charge — that our plans, our preparations, our intelligence were the load-bearing walls of our life. This aphorism gently reveals that architecture, not to shame us, but to free us. The anxiety is pointing to where the attachment is. And the cure is not effort — it is surrender.",
+      "gentleAction": "Ask yourself honestly: what am I trying to control that isn't mine to control?",
+      "actionIcon": "psychology",
+      "moods": ["anxious"]
+    },
+    {
+      "type": "ayah",
+      "arabicText": "وَلَسَوْفَ يُعْطِيكَ رَبُّكَ فَتَرْضَىٰ",
+      "surahName": "Surah Ad-Duha",
+      "verseReference": "93:5",
+      "translationText": "And your Lord is going to give you, and you will be satisfied.",
+      "reflection": "This verse was revealed during a period of divine silence — when revelation paused and the Prophet ﷺ felt a darkness he could not name. Allah's response was not an explanation. It was a promise. The verb tense in Arabic indicates absolute certainty — not 'perhaps', not 'if you deserve it', but 'will give'. And the promise is not merely of things but of a satisfaction so complete the heart will forget it ever ached. Whatever caused this heaviness, your story is not finished.",
+      "gentleAction": "Take a slow breath and offer a short du'a for ease, in your own words.",
+      "actionIcon": "air",
+      "moods": ["heavy-heart"]
+    },
+    {
+      "type": "ayah",
+      "arabicText": "إِنَّ اللَّهَ مَعَ الصَّابِرِينَ",
+      "surahName": "Surah Al-Baqarah",
+      "verseReference": "2:153",
+      "translationText": "Indeed, Allah is with the patient.",
+      "reflection": "The preposition 'ma'a' — with — is one of the most intimate words in Arabic. It does not mean Allah observes you from a distance, or approves of your patience from afar. It means He is beside you, in the thickness of it, in the very weight you are feeling right now. Sabr is not the absence of feeling — it is choosing, moment by moment, not to let pain have the final word. And in that choosing, you have the most profound company.",
+      "gentleAction": "Let yourself feel this fully for five minutes — grief that is witnessed can begin to move.",
+      "actionIcon": "favorite",
+      "moods": ["heavy-heart"]
+    },
+    {
+      "type": "ayah",
+      "arabicText": "وَبَشِّرِ الصَّابِرِينَ ۝ الَّذِينَ إِذَا أَصَابَتْهُم مُّصِيبَةٌ قَالُوا إِنَّا لِلَّهِ وَإِنَّا إِلَيْهِ رَاجِعُونَ",
+      "surahName": "Surah Al-Baqarah",
+      "verseReference": "2:155-156",
+      "translationText": "And give good tidings to the patient — those who, when afflicted with a calamity, say: Indeed we belong to Allah, and indeed to Him we will return.",
+      "reflection": "Inna lillahi wa inna ilayhi raji'un is not a funeral phrase. It is a cosmological statement: we come from a source greater than ourselves, and we are moving toward a reunion. Everything between — including this grief — is held within that arc. The 'good tidings' Allah promises to the patient are not reserved for later. They begin the moment you turn back to Him with this acknowledgment on your lips.",
+      "gentleAction": "Recite inna lillahi wa inna ilayhi raji'un slowly three times, and mean each word.",
+      "actionIcon": "spa",
+      "moods": ["heavy-heart"]
+    },
+    {
+      "type": "hadith",
+      "arabicTextHadith": "إِنَّ عِظَمَ الْجَزَاءِ مَعَ عِظَمِ الْبَلَاءِ وَإِنَّ اللَّهَ إِذَا أَحَبَّ قَوْمًا ابْتَلَاهُمْ فَمَنْ رَضِيَ فَلَهُ الرِّضَا وَمَنْ سَخِطَ فَلَهُ السَّخَطُ",
+      "collection": "Jami' at-Tirmidhi",
+      "hadithReference": "Book 37, Hadith 2396",
+      "narrator": "Anas ibn Malik (رضي الله عنه)",
+      "grade": "Hasan",
+      "translationText": "The greatest reward comes with the greatest trial. When Allah loves a people He tests them. Whoever accepts that wins His pleasure, and whoever is discontent with that earns His wrath.",
+      "reflection": "This hadith offers a completely different frame for suffering: that intense trial is a sign of divine attention, not abandonment. The Prophets endured the greatest trials of all. And crucially, the hadith does not demand that you feel fine about it — it says those who 'accept' it earn His pleasure. Acceptance is not the same as pretending it doesn't hurt. It is simply choosing not to make the pain worse by fighting reality.",
+      "gentleAction": "Try to say 'I accept this' about one thing that is hurting you right now — even if only partially.",
+      "actionIcon": "open_hands",
+      "moods": ["heavy-heart", "overwhelmed"]
+    },
+    {
+      "type": "scholar_quote",
+      "scholarName": "Ibn al-Qayyim al-Jawziyyah",
+      "scholarSource": "Zad al-Ma'ad",
+      "translationText": "The heart will not find complete happiness except in turning to Allah. And when it turns to other than Allah, it will find fatigue, pain, and suffering.",
+      "reflection": "Ibn al-Qayyim spent his life mapping the interior landscape of the human heart. He wrote this not as a command but as an observation — a diagnosis. The heaviness you feel is real. But it often has a direction: it is pointing toward something that was never meant to satisfy completely. This is not a judgment. It is an invitation to look toward the only thing that actually can.",
+      "gentleAction": "Spend five minutes in quiet, turning your heart toward Allah — no words needed, just presence.",
+      "actionIcon": "center_focus_strong",
+      "moods": ["heavy-heart", "lost"]
+    },
+    {
+      "type": "ayah",
+      "arabicText": "لَئِن شَكَرْتُمْ لَأَزِيدَنَّكُمْ ۖ وَلَئِن كَفَرْتُمْ إِنَّ عَذَابِي لَشَدِيدٌ",
+      "surahName": "Surah Ibrahim",
+      "verseReference": "14:7",
+      "translationText": "If you are grateful, I will surely increase you in favor.",
+      "reflection": "This is the divine economy of gratitude — where shukr is not merely politeness but a force that multiplies. Allah uses the emphatic construction — the certainty is doubled for effect. And the promise is open-ended: 'increase' is not specified. Gratitude, when it comes from a heart that genuinely sees, sets off a chain reaction that even the grateful cannot fully anticipate. What you have today is already the seed of what comes next.",
+      "gentleAction": "Name three blessings you have not thanked Allah for in a while.",
+      "actionIcon": "edit_note",
+      "moods": ["grateful"]
+    },
+    {
+      "type": "ayah",
+      "arabicText": "فَاذْكُرُونِي أَذْكُرْكُمْ وَاشْكُرُوا لِي وَلَا تَكْفُرُونِ",
+      "surahName": "Surah Al-Baqarah",
+      "verseReference": "2:152",
+      "translationText": "So remember Me; I will remember you. And be grateful to Me and do not deny Me.",
+      "reflection": "The construction here is a divine exchange — you remember Allah, He remembers you. There is a quiet awe in this: the Creator of galaxies, in His own words, making a personal promise to remember you by name. Gratitude in this context is not just saying thank you — it is a form of awareness, of noticing. And every moment of genuine noticing is met with divine acknowledgment. Your gratitude right now is already being received.",
+      "gentleAction": "Say Alhamdulillah three times, letting each one land differently in your chest.",
+      "actionIcon": "spa",
+      "moods": ["grateful"]
+    },
+    {
+      "type": "hadith",
+      "arabicTextHadith": "انْظُرُوا إِلَى مَنْ هُوَ أَسْفَلَ مِنْكُمْ وَلَا تَنْظُرُوا إِلَى مَنْ هُوَ فَوْقَكُمْ فَإِنَّهُ أَجْدَرُ أَنْ لَا تَزْدَرُوا نِعْمَةَ اللَّهِ عَلَيْكُمْ",
+      "collection": "Sahih Muslim",
+      "hadithReference": "Book 55, Hadith 7430",
+      "narrator": "Abu Hurairah (رضي الله عنه)",
+      "grade": "Sahih",
+      "translationText": "Look at those below you and do not look at those above you, for it is more suitable that you should not consider the blessings of Allah as insignificant.",
+      "reflection": "The Prophet ﷺ gives us a practice, not merely a principle. When the eyes always scan upward — more wealth, more recognition, more ease — the blessings in hand become invisible. This hadith is a gentle redirection of gaze. Not downward out of pride, but downward with awareness — to see how much you have been given that others are still asking for. Gratitude requires comparison, and this is the right direction for it.",
+      "gentleAction": "Think of one person who would consider your ordinary day a gift. Sit with that.",
+      "actionIcon": "visibility",
+      "moods": ["grateful"]
+    },
+    {
+      "type": "hadith",
+      "arabicTextHadith": "مَنْ لَمْ يَشْكُرِ الْقَلِيلَ لَمْ يَشْكُرِ الْكَثِيرَ",
+      "collection": "Musnad Ahmad",
+      "hadithReference": "Hadith 18449",
+      "narrator": "Nu'man ibn Bashir (رضي الله عنه)",
+      "grade": "Hasan",
+      "translationText": "Whoever does not thank for the little will not thank for the much.",
+      "reflection": "Gratitude is a muscle trained on small things. The heart that waits for dramatic blessings before feeling grateful will find that dramatic blessings, when they arrive, also feel ordinary. The practice is noticing the ordinary first: the breath, the water, the moment of calm. Each one noticed is a piece of the soul being polished. Each one passed over ungratefully is a dimming. This fullness in your heart right now — begin with the small things that made it.",
+      "gentleAction": "Write down five small, ordinary things from today that you would miss if they were gone.",
+      "actionIcon": "format_list_bulleted",
+      "moods": ["grateful"]
+    },
+    {
+      "type": "scholar_quote",
+      "scholarName": "Ibn al-Qayyim al-Jawziyyah",
+      "scholarSource": "Madarij al-Salikin, Vol. 2",
+      "translationText": "Gratitude is built upon five pillars: the grateful person's submission before the One being thanked, their love for Him, their acknowledgment of His favor, their praise of Him for it, and that they do not use His favor to disobey Him.",
+      "reflection": "Ibn al-Qayyim maps gratitude as something far richer than a spoken word or a good feeling. He identifies it as a complete posture of the self: oriented toward Allah, moved by love, honest about its own dependence. True shukr is not an emotion that washes over us. It is an orientation we choose. The fullness you feel right now is an invitation into this deeper gratitude — one that stays not only when things are good.",
+      "gentleAction": "Reflect: are you using any of Allah's blessings in a way that might displease Him? Adjust one thing.",
+      "actionIcon": "balance",
+      "moods": ["grateful"]
+    },
+    {
+      "type": "ayah",
+      "arabicText": "وَوَجَدَكَ ضَالًّا فَهَدَىٰ",
+      "surahName": "Surah Ad-Duha",
+      "verseReference": "93:7",
+      "translationText": "And He found you lost and guided you.",
+      "reflection": "The word 'dallan' does not mean sinful — it means one who has not yet found the way. And the verse does not end with the lostness; it ends with guidance. Allah found the Prophet ﷺ in that state and guided him. This is the pattern. Feeling lost is not abandonment — it can be the very condition that makes guidance possible. You cannot be guided to somewhere you already are.",
+      "gentleAction": "Ask one honest question today: 'What do I actually need right now?' And sit with it.",
+      "actionIcon": "explore",
+      "moods": ["lost"]
+    },
+    {
+      "type": "ayah",
+      "arabicText": "وَمَن يَتَوَكَّلْ عَلَى اللَّهِ فَهُوَ حَسْبُهُ ۚ إِنَّ اللَّهَ بَالِغُ أَمْرِهِ",
+      "surahName": "Surah At-Talaq",
+      "verseReference": "65:3",
+      "translationText": "And whoever relies upon Allah — then He is sufficient for him. Indeed, Allah will accomplish His purpose.",
+      "reflection": "The word 'hasbuh' — sufficient for him — carries the weight of completion. Allah is not merely enough as a fallback. He is enough as a foundation. And 'baligh amrihi' — He accomplishes His purpose — means the plan is already in motion, already oriented toward completion. You do not need to see the whole path. You do not need to hold the map. You only need to take the next step toward the One who is already walking with you.",
+      "gentleAction": "Take a 10-minute walk with no destination. Just move, and notice what you notice.",
+      "actionIcon": "directions_walk",
+      "moods": ["lost", "anxious"]
+    },
+    {
+      "type": "ayah",
+      "arabicText": "إِنَّ مَعَ الْعُسْرِ يُسْرًا",
+      "surahName": "Surah Ash-Sharh",
+      "verseReference": "94:6",
+      "translationText": "Indeed, with hardship comes ease.",
+      "reflection": "When you are lost, the instinct is to find the exit immediately. But this verse says the ease is already with the hardship — not after it, not separate from it, but with it, right now, in the same moment. The Arabic preposition 'ma'a' means simultaneity. The ease is present even when invisible. The period of feeling lost is not a detour from your life — it is part of it, and the ease is already embedded in it.",
+      "gentleAction": "Identify one small thing that is good, even in the middle of this confusion.",
+      "actionIcon": "search",
+      "moods": ["lost"]
+    },
+    {
+      "type": "hadith",
+      "arabicTextHadith": "احْرِصْ عَلَى مَا يَنْفَعُكَ وَاسْتَعِنْ بِاللَّهِ وَلَا تَعْجِزْ وَإِنْ أَصَابَكَ شَيْءٌ فَلَا تَقُلْ لَوْ أَنِّي فَعَلْتُ كَانَ كَذَا وَكَذَا وَلَكِنْ قُلْ قَدَّرَ اللَّهُ وَمَا شَاءَ فَعَلَ",
+      "collection": "Sahih Muslim",
+      "hadithReference": "Book 46, Hadith 2664",
+      "narrator": "Abu Hurairah (رضي الله عنه)",
+      "grade": "Sahih",
+      "translationText": "Strive for what benefits you, seek Allah's help, and do not give up. If something befalls you, do not say 'If only I had done such-and-such.' Rather say: 'Allah has decreed and what He wills, He does.'",
+      "reflection": "The Prophet ﷺ gives us the two halves of a complete response to uncertainty: do what you can (strive, seek help, do not give up), and then release what you cannot (do not live in 'if only'). Feeling lost often comes from collapsing these two — either doing nothing and hoping circumstances change, or doing everything and still trying to control outcomes. This hadith draws the line exactly where peace lives.",
+      "gentleAction": "Do one concrete thing today that moves you forward, however small. Then let the rest go.",
+      "actionIcon": "start",
+      "moods": ["lost", "motivated"]
+    },
+    {
+      "type": "scholar_quote",
+      "scholarName": "Imam Al-Ghazali",
+      "scholarSource": "Ihya Ulum al-Din (Revival of the Religious Sciences)",
+      "translationText": "Know that the key to happiness is found in following the Prophet ﷺ in all his comings and goings, his actions and his rest — even in the way he eats, rises, sleeps, and speaks.",
+      "reflection": "Al-Ghazali understood that feeling lost is often a crisis of orientation, not a lack of effort. When the compass is off, more movement only takes you further from home. His answer was not philosophical abstraction but a practical, embodied return: look at how the Prophet ﷺ lived, and begin there. Not grand gestures, but the texture of a day — how he woke, how he ate, how he spoke. The sunnah as map.",
+      "gentleAction": "Revive one sunnah practice you have neglected — even something small like beginning with bismillah.",
+      "actionIcon": "menu_book",
+      "moods": ["lost"]
+    },
+    {
+      "type": "ayah",
+      "arabicText": "وَأَن لَّيْسَ لِلْإِنسَانِ إِلَّا مَا سَعَىٰ ۝ وَأَنَّ سَعْيَهُ سَوْفَ يُرَىٰ",
+      "surahName": "Surah An-Najm",
+      "verseReference": "53:39-40",
+      "translationText": "And that there is not for man except that for which he strives, and that his effort is going to be seen.",
+      "reflection": "This verse contains one of the most quietly radical ideas in the Quran: your effort matters. Not your background, not your lineage, not what others think — what you do. And then the second half, often overlooked: your striving will be seen. By Allah. Every attempt, every small push forward, every time you chose to try again — it is all being witnessed and recorded. Nothing is lost in that accounting.",
+      "gentleAction": "Identify one concrete action today that moves you toward what matters. Do only that.",
+      "actionIcon": "bolt",
+      "moods": ["motivated"]
+    },
+    {
+      "type": "ayah",
+      "arabicText": "وَلَا تَيْأَسُوا مِن رَّوْحِ اللَّهِ ۖ إِنَّهُ لَا يَيْأَسُ مِن رَّوْحِ اللَّهِ إِلَّا الْقَوْمُ الْكَافِرُونَ",
+      "surahName": "Surah Yusuf",
+      "verseReference": "12:87",
+      "translationText": "And do not despair of relief from Allah. Indeed, no one despairs of relief from Allah except the disbelieving people.",
+      "reflection": "This was spoken by Prophet Ya'qub — a man who had lost his beloved son for decades, who had wept until his eyes turned white, who had every human reason to surrender hope. And still he said: do not despair. The word 'rawh' comes from the same root as 'ruh' — spirit, breath, life. The relief Allah sends is not just situational change. It is life-breath itself. However dim things feel right now, the breath that rekindled a dying ember has never been withheld from someone who asked.",
+      "gentleAction": "Recall one moment in your life when something turned around unexpectedly. Hold it in your mind.",
+      "actionIcon": "local_fire_department",
+      "moods": ["motivated"]
+    },
+    {
+      "type": "ayah",
+      "arabicText": "وَشَاوِرْهُمْ فِي الْأَمْرِ ۖ فَإِذَا عَزَمْتَ فَتَوَكَّلْ عَلَى اللَّهِ",
+      "surahName": "Surah Ali 'Imran",
+      "verseReference": "3:159",
+      "translationText": "And consult them in the matter. And when you have decided, then rely upon Allah.",
+      "reflection": "Here is the divine formula for action: consult, decide, then release to Allah. This verse is addressed to the Prophet ﷺ himself, showing that even he was directed to think, discuss, and deliberate — and then, having decided, to move with tawakkul. The spark of motivation is not waiting for certainty. It is making the best decision you can with the knowledge you have, and then stepping forward with trust rather than anxiety.",
+      "gentleAction": "Make one decision you have been delaying. Then take the first step, however small.",
+      "actionIcon": "arrow_forward",
+      "moods": ["motivated", "lost"]
+    },
+    {
+      "type": "hadith",
+      "arabicTextHadith": "الْمُؤْمِنُ الْقَوِيُّ خَيْرٌ وَأَحَبُّ إِلَى اللَّهِ مِنَ الْمُؤْمِنِ الضَّعِيفِ وَفِي كُلٍّ خَيْرٌ احْرِصْ عَلَى مَا يَنْفَعُكَ",
+      "collection": "Sahih Muslim",
+      "hadithReference": "Book 46, Hadith 2664",
+      "narrator": "Abu Hurairah (رضي الله عنه)",
+      "grade": "Sahih",
+      "translationText": "The strong believer is better and more beloved to Allah than the weak believer, while there is good in both. Strive for that which benefits you.",
+      "reflection": "The Prophet ﷺ is not speaking of physical strength here — the scholars explain this as strength of faith, of resolve, of effort. The capacity to get back up. And crucially: 'while there is good in both' — this is not a rejection of struggle. It is simply a direction. Move toward strength. Strive. The fact that you are looking for motivation at all shows the believer in you has not gone quiet. It is still asking.",
+      "gentleAction": "Choose one thing that makes you stronger — in faith, in body, in mind — and do it today.",
+      "actionIcon": "fitness_center",
+      "moods": ["motivated"]
+    },
+    {
+      "type": "scholar_quote",
+      "scholarName": "Ibn al-Qayyim al-Jawziyyah",
+      "scholarSource": "Al-Fawa'id (A Collection of Wise Sayings)",
+      "translationText": "The one who is [truly] imprisoned is the one whose heart is imprisoned from Allah, and the one who is [truly] captured is the one whose soul is captured by its whims.",
+      "reflection": "Ibn al-Qayyim reframes imprisonment and freedom entirely. The greatest chains are not external circumstances — they are the internal ones: a heart cut off from Allah, a soul dragged around by every passing desire. When motivation fades, it is often because we are spending our energy on things that do not feed us. True freedom, and from it true momentum, begins by asking: what is my heart actually anchored to right now?",
+      "gentleAction": "Write down what you spent most of your energy on this week. Does it reflect what you actually value?",
+      "actionIcon": "key",
+      "moods": ["motivated", "lost"]
+    },
+    {
+      "type": "scholar_quote",
+      "scholarName": "Imam Al-Shafi'i",
+      "scholarSource": "Diwan Al-Shafi'i (Collected Poems)",
+      "translationText": "Pour out your needs only to Him who is generous. Leave those whose nature is stinginess and distance. If I weep to other than Allah, I have wept to one who cannot provide. And if I fear other than Allah, I have feared one with no real power.",
+      "reflection": "Al-Shafi'i — one of the greatest jurists in Islamic history — wrote this not in a treatise but in a poem, in a moment of personal reckoning. The wisdom is sharp: directing your deepest needs to those who cannot ultimately meet them is a form of exhaustion. It is not that people are unimportant — it is that there is a level of need that only Allah can answer. Bring that level to Him, and watch the anxiety about human approval begin to loosen.",
+      "gentleAction": "Identify one need you have been asking people to meet that you could bring directly to Allah in du'a.",
+      "actionIcon": "volunteer_activism",
+      "moods": ["anxious", "lost"]
+    },
+    {
+      "type": "scholar_quote",
+      "scholarName": "Imam Al-Nawawi",
+      "scholarSource": "Riyad as-Salihin, Introduction",
+      "translationText": "Know that the first thing obligatory upon you is sincerity of intention in all acts of worship and all matters. Sincerity transforms ordinary actions into worship and elevates the mundane into the sacred.",
+      "reflection": "Al-Nawawi begins his most famous work with intention — because he knew that the quality of a life is determined not by the volume of its deeds but by what animates them. When motivation fades, it often means the intention has drifted. We started doing something for Allah and slowly it became for status, or comfort, or habit. Returning to pure intention does not require changing what you do — it requires asking again: why am I doing this? And if the answer is Him, everything becomes lighter.",
+      "gentleAction": "Before your next action, pause and set an intention: 'I do this for Allah.'",
+      "actionIcon": "adjust",
+      "moods": ["motivated", "grateful"]
+    },
+    {
+      "type": "hadith",
+      "arabicTextHadith": "إِنَّ الدُّعَاءَ هُوَ الْعِبَادَةُ",
+      "collection": "Jami' at-Tirmidhi",
+      "hadithReference": "Book 48, Hadith 3372",
+      "narrator": "Al-Nu'man ibn Bashir (رضي الله عنه)",
+      "grade": "Sahih",
+      "translationText": "Indeed, du'a is worship.",
+      "reflection": "The Prophet ﷺ then recited the verse: 'Your Lord has said: Call upon Me; I will respond to you.' Du'a is not a last resort. It is not the thing you do when everything else fails. It is itself an act of worship — it is the relationship itself, not just a request within it. Every time you bring your heart to Allah in asking, you are already in the most important act available to you. The answer, whenever it comes, is secondary to the conversation.",
+      "gentleAction": "Make a du'a right now — in your own language, in your own words. Don't be formal. Just speak.",
+      "actionIcon": "record_voice_over",
+      "moods": ["anxious", "heavy-heart", "lost", "overwhelmed"]
+    }
+  ]
+}
