@@ -2,46 +2,91 @@
 
 import { AnimatePresence, motion } from "framer-motion";
 import Link from "next/link";
-import { useEffect, useState } from "react";
-import { type Ayah, ayahsByMood, type Mood } from "@/lib/ayah-data";
+import { useState } from "react";
+import { api } from "@/trpc/react";
+
+type MoodSlug =
+	| "overwhelmed"
+	| "anxious"
+	| "heavy-heart"
+	| "grateful"
+	| "lost"
+	| "motivated";
 
 interface GuidanceClientProps {
-	mood: Mood;
-	initialIndex?: number;
+	mood: MoodSlug;
 }
 
-export function GuidanceClient({
-	mood,
-	initialIndex = 0,
-}: GuidanceClientProps) {
-	const ayahs = ayahsByMood[mood];
-	const [currentIndex, setCurrentIndex] = useState(initialIndex);
+const easeOutQuart = [0.25, 1, 0.5, 1] as [number, number, number, number];
+
+export function GuidanceClient({ mood }: GuidanceClientProps) {
+	const [moodData] = api.moods.getBySlug.useSuspenseQuery({ slug: mood });
+	const [items] = api.content.getByMood.useSuspenseQuery({ mood });
+
+	const [currentIndex, setCurrentIndex] = useState(0);
 	const [direction, setDirection] = useState(1);
-	const [hasEntered, setHasEntered] = useState(false);
 
-	const ayah: Ayah = ayahs[currentIndex % ayahs.length]!;
+	const item = items[currentIndex % items.length];
 
-	useEffect(() => {
-		// Trigger entrance animation after mount
-		const t = setTimeout(() => setHasEntered(true), 50);
-		return () => clearTimeout(t);
-	}, []);
+	if (!item || !moodData) return null;
 
-	function handleNextAyah() {
+	function handleNext() {
 		setDirection(1);
-		setCurrentIndex((prev) => (prev + 1) % ayahs.length);
+		setCurrentIndex((prev) => (prev + 1) % items.length);
 	}
 
-	const easeOutQuart = [0.25, 1, 0.5, 1] as [number, number, number, number];
+	// ── Source attribution line based on content type ──────────────────────
+	function renderSourceLine() {
+		if (!item) return null;
+		if (item.type === "ayah") {
+			return (
+				<p className="mt-2 font-bold text-[11px] text-primary uppercase tracking-[0.18em]">
+					— {item.surahName} {item.verseReference}
+				</p>
+			);
+		}
+		if (item.type === "hadith") {
+			return (
+				<p className="mt-2 font-bold text-[11px] text-primary uppercase tracking-[0.18em]">
+					— {item.collection}
+					{item.hadithReference ? `, ${item.hadithReference}` : ""}
+					{item.narrator ? ` · ${item.narrator}` : ""}
+					{item.grade ? ` · ${item.grade}` : ""}
+				</p>
+			);
+		}
+		// scholar_quote
+		return (
+			<p className="mt-2 font-bold text-[11px] text-primary uppercase tracking-[0.18em]">
+				— {item.scholarName}
+				{item.scholarSource ? `, ${item.scholarSource}` : ""}
+			</p>
+		);
+	}
+
+	// ── Arabic text (ayah or hadith; scholar quotes usually have no Arabic) ─
+	const arabicText =
+		item.type === "ayah"
+			? item.arabicText
+			: item.type === "hadith"
+				? item.arabicTextHadith
+				: null;
+
+	// ── Content type label shown in top-left type badge ────────────────────
+	const typeLabel =
+		item.type === "ayah"
+			? "Quranic Verse"
+			: item.type === "hadith"
+				? "Hadith"
+				: "Scholar";
 
 	return (
 		<div className="relative flex min-h-screen flex-col bg-[#f6f8f6]">
-			{/* Ambient background pattern — subtle, geometric, purposeful */}
+			{/* Ambient background pattern */}
 			<div
 				aria-hidden="true"
 				className="pointer-events-none absolute inset-0 overflow-hidden"
 			>
-				{/* Top-right crescent shape */}
 				<div
 					className="absolute -top-32 -right-32 h-[520px] w-[520px] rounded-full border border-primary/8"
 					style={{ borderWidth: "1px" }}
@@ -50,12 +95,10 @@ export function GuidanceClient({
 					className="absolute -top-20 -right-20 h-[360px] w-[360px] rounded-full border border-primary/6"
 					style={{ borderWidth: "1px" }}
 				/>
-				{/* Bottom-left mirror */}
 				<div
 					className="absolute -bottom-32 -left-32 h-[420px] w-[420px] rounded-full border border-primary/6"
 					style={{ borderWidth: "1px" }}
 				/>
-				{/* Vertical faint rule — editorial structure */}
 				<div className="absolute top-0 left-1/2 h-full w-px bg-gradient-to-b from-transparent via-primary/5 to-transparent" />
 			</div>
 
@@ -92,52 +135,65 @@ export function GuidanceClient({
 						transition={{ duration: 0.55, ease: easeOutQuart }}
 					>
 						<span className="inline-flex items-center gap-1.5 rounded-full border border-primary/25 bg-primary/10 px-3.5 py-1 font-bold text-[11px] text-primary uppercase tracking-widest">
-							{ayah.moodLabel}
+							{moodData.label}
 						</span>
 						<p className="max-w-md font-light text-[15px] text-slate-500 leading-relaxed">
-							{ayah.moodContext}
+							{moodData.contextLine}
 						</p>
-						{/* Thin accent rule — editorial touch */}
 						<div className="mt-1 h-px w-10 bg-primary/40" />
 					</motion.div>
 
-					{/* ── Arabic text ── */}
+					{/* ── Arabic text (ayah / hadith only) ── */}
+					<AnimatePresence mode="wait">
+						{arabicText && (
+							<motion.div
+								animate={{ opacity: 1, y: 0 }}
+								className="mb-10"
+								exit={{ opacity: 0, y: direction < 0 ? 24 : -24 }}
+								initial={{ opacity: 0, y: 24 }}
+								key={`arabic-${currentIndex}`}
+								transition={{ duration: 0.5, ease: easeOutQuart }}
+							>
+								<blockquote
+									className="text-right font-arabic"
+									dir="rtl"
+									lang="ar"
+									style={{
+										fontSize: "clamp(2rem, 5vw, 3.5rem)",
+										lineHeight: 2,
+										fontWeight: 700,
+										color: "oklch(15% 0.02 145)",
+										letterSpacing: "-0.01em",
+									}}
+								>
+									{arabicText}
+								</blockquote>
+							</motion.div>
+						)}
+					</AnimatePresence>
+
+					{/* ── Translation + source ── */}
 					<AnimatePresence mode="wait">
 						<motion.div
 							animate={{ opacity: 1, y: 0 }}
 							className="mb-10"
 							exit={{ opacity: 0, y: direction < 0 ? 24 : -24 }}
 							initial={{ opacity: 0, y: 24 }}
-							key={`ayah-${currentIndex}`}
+							key={`translation-${currentIndex}`}
 							transition={{ duration: 0.5, ease: easeOutQuart }}
 						>
-							{/* Arabic — the centerpiece, large, right-to-left, with generous leading */}
-							<blockquote
-								className="text-right font-arabic"
-								dir="rtl"
-								lang="ar"
-								style={{
-									fontSize: "clamp(2rem, 5vw, 3.5rem)",
-									lineHeight: 2,
-									fontWeight: 700,
-									color: "oklch(15% 0.02 145)",
-									letterSpacing: "-0.01em",
-								}}
-							>
-								{ayah.arabic}
-							</blockquote>
-
-							{/* Translation */}
-							<div className="mt-8 border-primary/30 border-l-2 pl-5">
+							{/* Content type micro-label */}
+							<p className="mb-3 font-bold text-[10px] text-slate-400 uppercase tracking-[0.2em]">
+								{typeLabel}
+							</p>
+							<div className="border-primary/30 border-l-2 pl-5">
 								<p
 									className="font-light text-slate-700 italic leading-relaxed"
 									style={{ fontSize: "clamp(1rem, 2.5vw, 1.2rem)" }}
 								>
-									&ldquo;{ayah.translation}&rdquo;
+									&ldquo;{item.translationText}&rdquo;
 								</p>
-								<p className="mt-2 font-bold text-[11px] text-primary uppercase tracking-[0.18em]">
-									— {ayah.surahName} {ayah.reference}
-								</p>
+								{renderSourceLine()}
 							</div>
 						</motion.div>
 					</AnimatePresence>
@@ -152,7 +208,6 @@ export function GuidanceClient({
 							key={`reflection-${currentIndex}`}
 							transition={{ duration: 0.5, delay: 0.1, ease: easeOutQuart }}
 						>
-							{/* Label as inline text marker, not a card header */}
 							<div className="mb-3 flex items-center gap-3">
 								<span className="font-bold text-[10px] text-primary/70 uppercase tracking-[0.2em]">
 									Reflection
@@ -163,7 +218,7 @@ export function GuidanceClient({
 								className="text-slate-600 leading-[1.85]"
 								style={{ fontSize: "clamp(0.9rem, 2vw, 1.05rem)" }}
 							>
-								{ayah.reflection}
+								{item.reflection}
 							</p>
 						</motion.section>
 					</AnimatePresence>
@@ -188,14 +243,14 @@ export function GuidanceClient({
 							<div className="flex items-start gap-3.5">
 								<div className="mt-0.5 flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-primary/15 text-primary">
 									<span className="material-symbols-outlined text-[18px]">
-										{ayah.actionIcon}
+										{item.actionIcon}
 									</span>
 								</div>
 								<p
 									className="font-medium text-slate-700 leading-relaxed"
 									style={{ fontSize: "clamp(0.9rem, 2vw, 1rem)" }}
 								>
-									{ayah.gentleAction}
+									{item.gentleAction}
 								</p>
 							</div>
 						</motion.div>
@@ -210,7 +265,7 @@ export function GuidanceClient({
 					>
 						<button
 							className="flex flex-1 items-center justify-center gap-2.5 rounded-xl bg-primary px-7 py-4 font-bold text-[#112116] text-[13px] tracking-wide transition-all hover:opacity-90 active:scale-[0.98]"
-							onClick={handleNextAyah}
+							onClick={handleNext}
 							type="button"
 						>
 							<span className="material-symbols-outlined text-[18px]">
@@ -230,12 +285,27 @@ export function GuidanceClient({
 						</Link>
 					</motion.div>
 
-					{/* Ayah counter indicator */}
-					<div className="mt-6 flex justify-center gap-1.5">
-						{ayahs.map((a, i) => (
-							<button key={a.reference} type="button" />
-						))}
-					</div>
+					{/* Progress dots */}
+					{items.length > 1 && (
+						<div className="mt-6 flex justify-center gap-1.5">
+							{items.map((dotItem, i) => (
+								<button
+									aria-label={`Go to item ${i + 1}`}
+									className={`h-1.5 rounded-full transition-all ${
+										i === currentIndex % items.length
+											? "w-5 bg-primary"
+											: "w-1.5 bg-slate-300 hover:bg-slate-400"
+									}`}
+									key={dotItem.id}
+									onClick={() => {
+										setDirection(i > currentIndex ? 1 : -1);
+										setCurrentIndex(i);
+									}}
+									type="button"
+								/>
+							))}
+						</div>
+					)}
 				</div>
 			</main>
 
