@@ -1,19 +1,68 @@
+import Link from "next/link";
+
 export function CTASection() {
-    return (
-        <section className="px-6 py-24 w-full">
-            <div className="mx-auto max-w-5xl overflow-hidden rounded-[2rem] bg-background-dark p-12 text-center text-white lg:p-20 relative">
-                {/* Abstract Pattern Background */}
-                <div className="absolute inset-0 opacity-10" style={{ backgroundImage: "radial-gradient(circle at 2px 2px, #19e65e 1px, transparent 0)", backgroundSize: "40px 40px" }}></div>
-                <div className="relative z-10">
-                    <h2 className="mb-6 text-3xl font-bold md:text-5xl">Your heart deserves this peace.</h2>
-                    <p className="mx-auto mb-10 max-w-xl text-lg text-slate-400">
-                        Join thousands of souls finding daily serenity through the wisdom of the Qur'an.
-                    </p>
-                    <button className="inline-flex h-14 items-center justify-center rounded-xl bg-primary px-10 text-lg font-bold text-background-dark transition-transform hover:scale-105 active:scale-95 shadow-lg shadow-primary/20">
-                        Begin Your Journey
-                    </button>
-                </div>
-            </div>
-        </section>
-    );
+	return (
+		<section
+			className="w-full px-6 py-28 md:px-12"
+			style={{ borderTop: "1px solid oklch(88% 0.008 145)" }}
+		>
+			<div className="mx-auto flex max-w-2xl flex-col items-center gap-8 text-center">
+				{/* Arabic fragment — parchment anchor, not a header */}
+				<p
+					className="font-arabic text-slate-700 leading-[1.9] opacity-80"
+					dir="rtl"
+					lang="ar"
+					style={{
+						fontSize: "clamp(1.4rem, 3vw, 2rem)",
+						color: "oklch(32% 0.022 145)",
+						fontWeight: 700,
+					}}
+				>
+					وَاذْكُر رَّبَّكَ إِذَا نَسِيتَ
+				</p>
+
+				{/* Translation */}
+				<p
+					className="font-light text-slate-400 italic"
+					style={{ fontSize: "0.8125rem" }}
+				>
+					&ldquo;And remember your Lord when you forget.&rdquo;
+					<span
+						className="ml-2 uppercase not-italic tracking-[0.14em]"
+						style={{ fontSize: "0.65rem" }}
+					>
+						Al-Kahf 18:24
+					</span>
+				</p>
+
+				{/* Thin ruled divider */}
+				<div
+					className="h-px w-12"
+					style={{ background: "oklch(85% 0.01 145)" }}
+				/>
+
+				{/* Invitation — one gentle line, no hype */}
+				<p
+					className="font-light text-slate-500 leading-[1.8]"
+					style={{ fontSize: "clamp(0.9rem, 2vw, 1.05rem)" }}
+				>
+					When you are ready, name what you feel.{" "}
+					<br className="hidden md:block" />
+					Guidance has been waiting a long time.
+				</p>
+
+				{/* Text link — not a large button */}
+				<Link
+					className="group inline-flex items-center gap-2 font-medium text-slate-900 transition-colors duration-150 hover:text-primary"
+					href="/moods"
+					style={{ fontSize: "0.9375rem" }}
+				>
+					<span>Begin now</span>
+					<span className="material-symbols-outlined text-[15px] text-primary transition-transform duration-200 group-hover:translate-x-0.5">
+						arrow_forward
+					</span>
+				</Link>
+			</div>
+		</section>
+	);
 }

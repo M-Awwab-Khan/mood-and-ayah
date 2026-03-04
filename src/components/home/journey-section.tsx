@@ -1,56 +1,101 @@
+const STEPS = [
+	{
+		n: "01",
+		title: "Name what you feel",
+		body: "Start with honesty. No mood is too small, too heavy, or too complicated to bring here.",
+	},
+	{
+		n: "02",
+		title: "Receive what speaks",
+		body: "An ayah, a hadith, or a word from a scholar — drawn from sources that have endured centuries.",
+	},
+	{
+		n: "03",
+		title: "Sit with it",
+		body: "Read slowly. Let the words meet the feeling. There is no action required beyond presence.",
+	},
+	{
+		n: "04",
+		title: "Return when needed",
+		body: "The heart changes. Come back. Different states open different doors.",
+	},
+];
+
 export function JourneySection() {
-    return (
-        <section className="bg-white/50 py-24 px-6 w-full">
-            <div className="mx-auto max-w-7xl">
-                <div className="mb-16 text-center">
-                    <h2 className="text-3xl font-bold tracking-tight md:text-4xl">The Path to Peace</h2>
-                    <p className="mt-4 text-slate-600">A gentle journey from emotional weight to spiritual tranquility.</p>
-                    <div className="mt-6 inline-flex items-center gap-2 rounded-full border border-primary/20 bg-primary/5 px-4 py-1.5">
-                        <span className="material-symbols-outlined text-[18px] text-primary">verified</span>
-                        <span className="text-xs font-bold text-slate-700">Authentic Sources Verified</span>
-                    </div>
-                </div>
-                <div className="grid grid-cols-1 gap-8 md:grid-cols-4">
-                    <div className="relative flex flex-col items-center text-center">
-                        <div className="mb-6 flex h-16 w-16 items-center justify-center rounded-2xl bg-primary/10 text-primary">
-                            <span className="material-symbols-outlined text-3xl">favorite</span>
-                        </div>
-                        <h4 className="mb-2 text-lg font-bold">Your Emotion</h4>
-                        <p className="text-sm text-slate-600">Acknowledge your current state without any judgment.</p>
-                        {/* Connector Arrow Hidden on mobile */}
-                        <div className="absolute top-8 left-full hidden w-full -translate-x-8 items-center md:flex">
-                            <div className="h-[1px] w-full bg-gradient-to-r from-primary/30 to-transparent"></div>
-                        </div>
-                    </div>
-                    <div className="relative flex flex-col items-center text-center">
-                        <div className="mb-6 flex h-16 w-16 items-center justify-center rounded-2xl bg-primary/10 text-primary">
-                            <span className="material-symbols-outlined text-3xl">auto_stories</span>
-                        </div>
-                        <h4 className="mb-2 text-lg font-bold">Divine Guidance</h4>
-                        <p className="text-sm text-slate-600">Receive a curated Ayah that speaks directly to your heart.</p>
-                        <div className="absolute top-8 left-full hidden w-full -translate-x-8 items-center md:flex">
-                            <div className="h-[1px] w-full bg-gradient-to-r from-primary/30 to-transparent"></div>
-                        </div>
-                    </div>
-                    <div className="relative flex flex-col items-center text-center">
-                        <div className="mb-6 flex h-16 w-16 items-center justify-center rounded-2xl bg-primary/10 text-primary">
-                            <span className="material-symbols-outlined text-3xl">self_improvement</span>
-                        </div>
-                        <h4 className="mb-2 text-lg font-bold">Reflection</h4>
-                        <p className="text-sm text-slate-600">Contemplate the wisdom and its application in your daily life.</p>
-                        <div className="absolute top-8 left-full hidden w-full -translate-x-8 items-center md:flex">
-                            <div className="h-[1px] w-full bg-gradient-to-r from-primary/30 to-transparent"></div>
-                        </div>
-                    </div>
-                    <div className="flex flex-col items-center text-center">
-                        <div className="mb-6 flex h-16 w-16 items-center justify-center rounded-2xl bg-primary text-background-dark">
-                            <span className="material-symbols-outlined text-3xl font-bold">water_drop</span>
-                        </div>
-                        <h4 className="mb-2 text-lg font-bold">Tranquility</h4>
-                        <p className="text-sm text-slate-600">Find lasting peace through deep spiritual connection.</p>
-                    </div>
-                </div>
-            </div>
-        </section>
-    );
+	return (
+		<section
+			className="w-full px-6 py-24 md:px-12"
+			id="how-it-works"
+			style={{ background: "oklch(97.5% 0.006 145)" }}
+		>
+			<div className="mx-auto max-w-7xl">
+				{/* Section label */}
+				<div className="mb-16 flex items-center gap-4">
+					<div className="h-px w-8 bg-primary/50" />
+					<p
+						className="font-medium text-primary uppercase tracking-[0.2em]"
+						style={{ fontSize: "0.68rem" }}
+					>
+						How it works
+					</p>
+				</div>
+
+				{/* Steps — horizontal ruled layout on desktop, stacked on mobile */}
+				<div className="grid grid-cols-1 gap-0 md:grid-cols-4">
+					{STEPS.map((step, i) => (
+						<div
+							className="relative flex flex-col gap-5 border-t py-8 md:border-t md:pr-10"
+							key={step.n}
+							style={{ borderColor: "oklch(88% 0.008 145)" }}
+						>
+							{/* Step number */}
+							<span
+								className="font-light text-slate-300 tabular-nums"
+								style={{ fontSize: "0.7rem", letterSpacing: "0.05em" }}
+							>
+								{step.n}
+							</span>
+
+							{/* Title */}
+							<h3
+								className="font-semibold text-slate-800 leading-snug"
+								style={{
+									fontSize: "clamp(1rem, 2vw, 1.125rem)",
+									letterSpacing: "-0.02em",
+								}}
+							>
+								{step.title}
+							</h3>
+
+							{/* Body */}
+							<p
+								className="font-light text-slate-500 leading-[1.75]"
+								style={{ fontSize: "0.8125rem" }}
+							>
+								{step.body}
+							</p>
+
+							{/* Connector — a thin primary dot between steps, desktop only */}
+							{i < STEPS.length - 1 && (
+								<span
+									aria-hidden="true"
+									className="absolute top-[-1px] right-0 hidden h-px w-10 md:block"
+									style={{ background: "oklch(88% 0.008 145)" }}
+								/>
+							)}
+						</div>
+					))}
+				</div>
+
+				{/* Closing annotation — editorial footnote style */}
+				<p
+					className="mt-16 font-light text-slate-300 leading-relaxed"
+					style={{ fontSize: "0.75rem" }}
+				>
+					All guidance is drawn from the Qur&rsquo;an, authenticated hadith
+					collections, and classical scholars. Sources are cited in full.
+				</p>
+			</div>
+		</section>
+	);
 }

@@ -1,25 +1,45 @@
 import Link from "next/link";
 
 export function Footer() {
-    return (
-        <footer className="border-t border-slate-200 py-12 px-6 mt-12 bg-white/50">
-            <div className="mx-auto max-w-7xl flex flex-col md:flex-row justify-between items-center gap-8">
-                <div className="flex items-center gap-2">
-                    <div className="flex h-6 w-6 items-center justify-center rounded bg-primary text-[10px] font-bold text-background-dark">
-                        <span className="material-symbols-outlined text-sm">menu_book</span>
-                    </div>
-                    <span className="text-sm font-bold tracking-tight">Mood and Ayah</span>
-                </div>
-                <div className="flex flex-wrap justify-center gap-8 text-sm font-medium text-slate-500">
-                    <Link className="hover:text-primary transition-colors" href="#">Privacy</Link>
-                    <Link className="hover:text-primary transition-colors" href="#">Terms of Service</Link>
-                    <Link className="hover:text-primary transition-colors" href="#">Methodology</Link>
-                    <Link className="hover:text-primary transition-colors" href="#">Contact</Link>
-                </div>
-                <div className="text-xs text-slate-400">
-                    © {new Date().getFullYear()} Mood and Ayah. All rights reserved.
-                </div>
-            </div>
-        </footer>
-    );
+	return (
+		<footer
+			className="w-full px-8 py-7 md:px-12"
+			style={{ borderTop: "1px solid oklch(88% 0.008 145)" }}
+		>
+			<div className="mx-auto flex max-w-7xl items-center justify-between">
+				{/* Wordmark */}
+				<Link className="group flex items-center gap-2.5" href="/">
+					<div className="flex h-6 w-6 items-center justify-center rounded-md bg-primary text-[#0d1f10] transition-transform group-hover:scale-105">
+						<span
+							className="material-symbols-outlined font-bold leading-none"
+							style={{ fontSize: "13px" }}
+						>
+							menu_book
+						</span>
+					</div>
+					<span className="font-semibold text-[13px] text-slate-800 tracking-tight">
+						Mood &amp; Ayah
+					</span>
+				</Link>
+
+				{/* Links — centre */}
+				<div className="hidden gap-8 md:flex">
+					{["Privacy", "Methodology", "Contact"].map((label) => (
+						<Link
+							className="font-light text-[12px] text-slate-300 transition-colors hover:text-slate-600"
+							href="#"
+							key={label}
+						>
+							{label}
+						</Link>
+					))}
+				</div>
+
+				{/* Copyright */}
+				<span className="font-light text-[12px] text-slate-300">
+					&copy; {new Date().getFullYear()} Mood and Ayah
+				</span>
+			</div>
+		</footer>
+	);
 }
