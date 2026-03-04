@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&amp;family=Manrope:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              colors: {
+                "primary": "#19e65e",
+                "background-light": "#f6f8f6",
+                "background-dark": "#112116",
+              },
+              fontFamily: {
+                "display": ["Manrope", "sans-serif"],
+                "arabic": ["Amiri", "serif"]
+              },
+              borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+            },
+          },
+        }
+    </script>
+<style>
+        .arabic-text {
+            font-family: 'Amiri', serif;
+            line-height: 1.8;
+        }
+    </style>
+</head>
+<body class="bg-background-light dark:bg-background-dark font-display text-slate-900 dark:text-slate-100 transition-colors duration-300">
+<div class="relative flex min-h-screen w-full flex-col overflow-x-hidden">
+<div class="layout-container flex h-full grow flex-col">
+<!-- Top Navigation -->
+<header class="flex items-center justify-between border-b border-primary/10 px-6 py-4 md:px-20 lg:px-40">
+<div class="flex items-center gap-3">
+<div class="flex h-8 w-8 items-center justify-center rounded-lg bg-primary/20 text-primary">
+<span class="material-symbols-outlined text-xl">auto_awesome</span>
+</div>
+<h2 class="text-lg font-bold tracking-tight">Mood &amp; Ayah</h2>
+</div>
+<button class="flex h-10 w-10 items-center justify-center rounded-full bg-primary/10 text-slate-700 dark:text-slate-300 hover:bg-primary/20 transition-all">
+<span class="material-symbols-outlined">close</span>
+</button>
+</header>
+<main class="flex flex-1 flex-col items-center justify-center px-6 py-12 md:px-20 lg:px-40">
+<div class="w-full max-w-3xl space-y-16 text-center">
+<!-- Emotional Context Header -->
+<div class="space-y-3">
+<span class="inline-block px-4 py-1.5 rounded-full bg-primary/10 text-primary text-xs font-semibold uppercase tracking-wider">Healing</span>
+<h3 class="text-xl md:text-2xl font-medium text-primary/80">In moments when your heart feels heavy</h3>
+<div class="mx-auto h-px w-12 bg-primary/30"></div>
+</div>
+<!-- Sacred Text Centerpiece -->
+<div class="space-y-8 py-8">
+<h1 class="arabic-text text-5xl md:text-7xl font-bold leading-relaxed text-slate-900 dark:text-slate-50">
+                            وَلَسَوْفَ يُعْطِيكَ رَبُّكَ فَتَرْضَىٰ
+                        </h1>
+<div class="space-y-4 max-w-2xl mx-auto">
+<p class="text-xl md:text-2xl font-light italic leading-relaxed text-slate-700 dark:text-slate-300">
+                                "And your Lord is going to give you, and you will be satisfied."
+                            </p>
+<p class="text-sm font-semibold tracking-widest uppercase text-primary">
+                                — Surah Ad-Duha 93:5
+                            </p>
+</div>
+</div>
+<!-- Reflection Section -->
+<div class="bg-white/50 dark:bg-primary/5 rounded-3xl p-8 md:p-12 border border-primary/5">
+<h4 class="text-lg font-bold mb-4 flex items-center justify-center gap-2">
+<span class="material-symbols-outlined text-primary">spa</span> Reflection
+                        </h4>
+<p class="text-lg leading-relaxed text-slate-600 dark:text-slate-400 max-w-xl mx-auto">
+                            This verse was revealed during a period of silence and waiting. Just as the morning sun follows the darkest night, Allah's promise is certain. Your current struggle is not the end of your story; there is a satisfaction coming that will make your heart forget its heaviness.
+                        </p>
+</div>
+<!-- Gentle Action -->
+<div class="flex flex-col items-center gap-6 py-4">
+<div class="flex items-center gap-3 text-sm text-slate-500">
+<span class="h-px w-8 bg-slate-300"></span>
+<span>A gentle step forward</span>
+<span class="h-px w-8 bg-slate-300"></span>
+</div>
+<div class="flex items-center gap-4 text-lg font-medium text-slate-800 dark:text-slate-200">
+<span class="material-symbols-outlined text-primary">air</span>
+<span>Take a slow breath and offer a short dua for ease.</span>
+</div>
+</div>
+<!-- Flow Navigation -->
+<div class="flex flex-col sm:flex-row items-center justify-center gap-4 pt-8">
+<button class="w-full sm:w-auto flex items-center justify-center gap-2 px-8 py-4 rounded-xl bg-primary text-slate-900 font-bold hover:opacity-90 transition-all shadow-lg shadow-primary/20">
+<span class="material-symbols-outlined">refresh</span>
+                            Show me another reminder
+                        </button>
+<button class="w-full sm:w-auto flex items-center justify-center gap-2 px-8 py-4 rounded-xl bg-primary/10 text-slate-700 dark:text-slate-300 font-bold hover:bg-primary/20 transition-all border border-primary/10">
+<span class="material-symbols-outlined">mood</span>
+                            Return to moods
+                        </button>
+</div>
+</div>
+</main>
+<!-- Footer Decorative Element -->
+<footer class="py-10 flex justify-center opacity-30">
+<div class="h-16 w-16 border-t-2 border-r-2 border-primary rounded-tr-[40px] rotate-45"></div>
+</footer>
+</div>
+</div>
+</body></html>
