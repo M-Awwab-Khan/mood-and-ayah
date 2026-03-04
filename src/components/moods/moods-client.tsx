@@ -2,6 +2,7 @@
 
 import Link from "next/link";
 import { useEffect, useState } from "react";
+import { Logo } from "@/components/ui/logo";
 
 const moods = [
 	{
@@ -63,10 +64,8 @@ export function MoodsClient() {
 			{/* Minimal nav — this page is a threshold, not a destination */}
 			<header className="flex items-center justify-between border-primary/8 border-b px-8 py-5 md:px-16">
 				<Link className="group flex items-center gap-2.5" href="/">
-					<div className="flex h-7 w-7 items-center justify-center rounded-md bg-primary text-[#0d1f10] transition-transform group-hover:scale-105">
-						<span className="material-symbols-outlined font-bold text-[16px] leading-none">
-							menu_book
-						</span>
+					<div className="flex items-center justify-center transition-transform group-hover:scale-105">
+						<Logo className="h-6 w-6 text-slate-900" />
 					</div>
 					<span className="font-bold text-[15px] text-slate-900 tracking-tight">
 						Mood &amp; Ayah
