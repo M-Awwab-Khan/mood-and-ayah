@@ -93,7 +93,7 @@ export function GuidanceClient({ mood }: GuidanceClientProps) {
 			style={{ background: "oklch(97.5% 0.006 145)" }}
 		>
 			{/* Ruled page line — vertical — runs full height, subtle editorial structure */}
-			<div
+			{/* <div
 				aria-hidden="true"
 				className="pointer-events-none absolute top-0 bottom-0 hidden w-px md:block"
 				style={{
@@ -102,7 +102,7 @@ export function GuidanceClient({ mood }: GuidanceClientProps) {
 						"linear-gradient(to bottom, transparent, oklch(88% 0.008 145) 15%, oklch(88% 0.008 145) 85%, transparent)",
 					opacity: 0.5,
 				}}
-			/>
+			/> */}
 
 			{/* ── Navigation ── */}
 			<header
@@ -285,11 +285,10 @@ export function GuidanceClient({ mood }: GuidanceClientProps) {
 								{items.map((dotItem, i) => (
 									<button
 										aria-label={`Go to item ${i + 1}`}
-										className={`h-px transition-all duration-300 ${
-											i === currentIndex % items.length
+										className={`h-px transition-all duration-300 ${i === currentIndex % items.length
 												? "w-8 bg-slate-800"
 												: "w-4 bg-slate-300 hover:bg-slate-500"
-										}`}
+											}`}
 										key={dotItem.id}
 										onClick={() => {
 											setDirection(i > currentIndex ? 1 : -1);
