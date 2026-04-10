@@ -14,11 +14,12 @@ export function SavedClient() {
 	const { bookmarkedIds, toggleBookmark, isLoaded } = useBookmarks();
 
 	// Fetch all saved content by their IDs
-	const [savedItems] = api.content.getByIds.useSuspenseQuery(
-		{ ids: bookmarkedIds.length > 0 ? bookmarkedIds : [] },
+	const { data: savedItems = [], isLoading } = api.content.getByIds.useQuery(
+		{ ids: bookmarkedIds },
 		{
 			// We only want to enable the query if we have IDs, or if we have loaded local storage.
-			// But since useSuspenseQuery always fetches, we pass [] to return empty safely when no ids.
+			// This prevents SSR issues where localstorage is not available.
+			enabled: isLoaded && bookmarkedIds.length > 0,
 		},
 	);
 
@@ -122,7 +123,7 @@ export function SavedClient() {
 						</p>
 					</motion.div>
 
-					{!isLoaded ? (
+					{!isLoaded || isLoading ? (
 						<div className="flex justify-center py-20 opacity-50">
 							<span className="material-symbols-outlined animate-spin">
 								refresh
