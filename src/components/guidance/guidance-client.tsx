@@ -5,6 +5,7 @@ import Link from "next/link";
 import { useState, useEffect } from "react";
 import { api } from "@/trpc/react";
 import { Logo } from "@/components/ui/logo";
+import { useBookmarks } from "@/hooks/use-bookmarks";
 
 type MoodSlug =
 	| "overwhelmed"
@@ -27,6 +28,9 @@ export function GuidanceClient({ mood }: GuidanceClientProps) {
 	const [currentIndex, setCurrentIndex] = useState(0);
 	const [direction, setDirection] = useState(1);
 	const [mounted, setMounted] = useState(false);
+	const [toastMessage, setToastMessage] = useState<string | null>(null);
+
+	const { toggleBookmark, isBookmarked } = useBookmarks();
 
 	useEffect(() => {
 		const t = setTimeout(() => setMounted(true), 30);
@@ -40,6 +44,17 @@ export function GuidanceClient({ mood }: GuidanceClientProps) {
 	function handleNext() {
 		setDirection(1);
 		setCurrentIndex((prev) => (prev + 1) % items.length);
+	}
+
+	function handleToggleBookmark() {
+		if (!item) return;
+		const willBookmark = !isBookmarked(item.id);
+		toggleBookmark(item.id);
+
+		setToastMessage(
+			willBookmark ? "Saved to your collection" : "Removed from collection",
+		);
+		setTimeout(() => setToastMessage(null), 3000);
 	}
 
 	// ── Source attribution line based on content type ──────────────────────
@@ -131,25 +146,83 @@ export function GuidanceClient({ mood }: GuidanceClientProps) {
 				</Link>
 			</header>
 
+			{/* ── Toast Notification ── */}
+			<AnimatePresence>
+				{toastMessage && (
+					<motion.div
+						initial={{ opacity: 0, y: -20, x: "-50%" }}
+						animate={{ opacity: 1, y: 0, x: "-50%" }}
+						exit={{ opacity: 0, y: -10, x: "-50%" }}
+						className="fixed top-24 left-1/2 z-50 flex items-center gap-2 rounded-full border border-slate-200 bg-white/90 px-4 py-2.5 shadow-sm backdrop-blur-md"
+					>
+						<span className="material-symbols-outlined text-[14px] text-primary">
+							bookmark_added
+						</span>
+						<span className="font-medium text-[11px] text-slate-700 uppercase tracking-[0.1em]">
+							{toastMessage}
+						</span>
+					</motion.div>
+				)}
+			</AnimatePresence>
+
 			{/* ── Main content ── */}
 			<main className="relative z-10 flex flex-1 flex-col justify-center px-6 py-12 md:px-12 lg:px-24">
 				<div className="mx-auto w-full max-w-3xl">
 					{/* Mood Context */}
 					<motion.div
 						animate={{ opacity: 1, y: 0 }}
-						className="mb-16 md:mb-24"
+						className="mb-16 flex items-start justify-between gap-6 md:mb-24"
 						initial={{ opacity: 0, y: 16 }}
 						transition={{ duration: 0.6, ease: easeOutQuart, delay: 0.1 }}
 					>
-						<p className="mb-4 font-medium text-[10px] text-primary uppercase tracking-[0.22em]">
-							You are feeling {moodData.label}
-						</p>
-						<p
-							className="max-w-xl font-light text-slate-500 leading-[1.8]"
-							style={{ fontSize: "clamp(1rem, 2vw, 1.15rem)" }}
-						>
-							{moodData.contextLine}
-						</p>
+						<div>
+							<p className="mb-4 font-medium text-[10px] text-primary uppercase tracking-[0.22em]">
+								You are feeling {moodData.label}
+							</p>
+							<p
+								className="max-w-xl font-light text-slate-500 leading-[1.8]"
+								style={{ fontSize: "clamp(1rem, 2vw, 1.15rem)" }}
+							>
+								{moodData.contextLine}
+							</p>
+						</div>
+
+						<div className="flex shrink-0 gap-3">
+							<Link
+								href="/saved"
+								className="flex h-10 w-10 items-center justify-center rounded-full border border-slate-200 text-slate-400 transition-all hover:border-slate-300 hover:text-slate-900"
+								title="View Saved Collection"
+							>
+								<span className="material-symbols-outlined text-[16px]">
+									bookmarks
+								</span>
+							</Link>
+							<button
+								type="button"
+								onClick={handleToggleBookmark}
+								className={`flex h-10 w-10 items-center justify-center rounded-full border transition-all ${
+									isBookmarked(item.id)
+										? "border-primary bg-primary/5 text-primary"
+										: "border-slate-200 text-slate-400 hover:border-slate-300 hover:text-slate-900"
+								}`}
+								title={
+									isBookmarked(item.id)
+										? "Remove from Collection"
+										: "Save to Collection"
+								}
+							>
+								<span
+									className="material-symbols-outlined text-[18px]"
+									style={{
+										fontVariationSettings: isBookmarked(item.id)
+											? "'FILL' 1"
+											: "'FILL' 0",
+									}}
+								>
+									bookmark
+								</span>
+							</button>
+						</div>
 					</motion.div>
 
 					<div className="relative">
@@ -285,10 +358,11 @@ export function GuidanceClient({ mood }: GuidanceClientProps) {
 								{items.map((dotItem, i) => (
 									<button
 										aria-label={`Go to item ${i + 1}`}
-										className={`h-px transition-all duration-300 ${i === currentIndex % items.length
+										className={`h-px transition-all duration-300 ${
+											i === currentIndex % items.length
 												? "w-8 bg-slate-800"
 												: "w-4 bg-slate-300 hover:bg-slate-500"
-											}`}
+										}`}
 										key={dotItem.id}
 										onClick={() => {
 											setDirection(i > currentIndex ? 1 : -1);
