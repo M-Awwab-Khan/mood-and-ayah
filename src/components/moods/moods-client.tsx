@@ -72,11 +72,15 @@ export function MoodsClient() {
 					</span>
 				</Link>
 
+				{/* Single CTA */}
 				<Link
-					className="font-medium text-[13px] text-slate-400 transition-colors hover:text-slate-700"
+					className="group flex items-center gap-1.5 font-medium text-[13px] text-slate-900 transition-all duration-200"
 					href="/"
 				>
-					← Back
+					<span className="material-symbols-outlined text-[15px] text-primary transition-transform duration-200 group-hover:translate-x-[-2px]">
+						arrow_back
+					</span>
+					Back
 				</Link>
 			</header>
 

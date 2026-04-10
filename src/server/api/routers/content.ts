@@ -1,4 +1,4 @@
-import { eq, sql } from "drizzle-orm";
+import { eq, inArray, sql } from "drizzle-orm";
 import { z } from "zod";
 
 import { createTRPCRouter, publicProcedure } from "@/server/api/trpc";
@@ -112,5 +112,21 @@ export const contentRouter = createTRPCRouter({
 				where: eq(content.id, input.id),
 			});
 			return item ?? null;
+		}),
+
+	/**
+	 * Returns multiple content items by ids.
+	 */
+	getByIds: publicProcedure
+		.input(z.object({ ids: z.array(z.number().int().positive()) }))
+		.query(async ({ ctx, input }) => {
+			console.log("GET BY IDS CALLED", input.ids);
+			if (!input.ids || input.ids.length === 0) return [];
+
+			const items = await ctx.db.query.content.findMany({
+				where: inArray(content.id, input.ids),
+			});
+
+			return items;
 		}),
 });
